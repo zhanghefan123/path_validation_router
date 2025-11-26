@@ -1,0 +1,7 @@
+{
+  "interfaces": ["eth0", "eth1"],
+  "routes": [
+    {"network": "10.0.0.0/24", "out_interface": "eth0"},
+    {"network": "0.0.0.0/0", "out_interface": "eth1"}
+  ]
+}
